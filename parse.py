@@ -7,7 +7,7 @@ from itertools import zip_longest
 class ParseHTML:
 	
 	def __init__ (self):
-		self.proxy = {'http': 'socks5h://info0e94Z:uSWfTT6Ybx@176.106.61.221:50101', 'https': 'socks5h://info0e94Z:uSWfTT6Ybx@176.106.61.221:50101'}
+		self.proxy = {'http': 'your proxy, if you need )'}
 		self.db = Storage ()
 		
 	def script_tag (self):
@@ -80,15 +80,3 @@ class ParseHTML:
 
 			
 		return new_post
-		
-		
-		
-#lol = ParseHTML()
-#print (need['categoriesWithFavoritesList'] ['15'] ['cats'])
-
-
-
-
-
-
-
